@@ -378,7 +378,7 @@
   transform: scale(1.07);
 }
 
-.destination-tag {
+.destination-difficulty {
   position: absolute;
   top: 17px;
   left: 17px;
@@ -1031,6 +1031,276 @@
     flex-direction: column;
     gap: 15px;
     text-align: center;
+  }
+
+}
+
+/* =================================
+   DESTINATIONS PAGE
+================================= */
+
+.destinations-hero {
+  min-height: 380px;
+  background:
+    linear-gradient(
+      rgba(15, 45, 27, 0.75),
+      rgba(15, 45, 27, 0.75)
+    ),
+    url("/images/hero.jpg") center/cover;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 70px 8%;
+}
+
+.destinations-hero-content {
+  max-width: 750px;
+}
+
+.destinations-hero-content > span {
+  color: #e5b95e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.destinations-hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 55px);
+  margin: 20px 0;
+}
+
+.destinations-hero-content p {
+  line-height: 1.8;
+  color: #e1e9df;
+}
+
+.all-destinations {
+  background: #fafbf8;
+}
+
+.destination-meta {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.destination-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #718075;
+}
+
+
+/* =================================
+   DESTINATION DETAILS PAGE
+================================= */
+
+.destination-details-hero {
+  height: 480px;
+  position: relative;
+}
+
+.destination-details-hero > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.destination-details-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(12, 31, 20, 0.85),
+    rgba(12, 31, 20, 0.15)
+  );
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8%;
+  color: white;
+}
+
+.destination-details-overlay > span {
+  color: #e5b95e;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.destination-details-overlay h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 60px);
+  margin: 20px 0;
+}
+
+.destination-details-overlay p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--green);
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 60px;
+}
+
+.details-main h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  color: var(--dark-green);
+  margin-bottom: 20px;
+}
+
+.details-description {
+  color: var(--muted);
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+.details-section {
+  margin-top: 35px;
+}
+
+.details-section h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--dark-green);
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.details-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.details-section li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 13px;
+}
+
+.details-section li svg {
+  color: #4c8145;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.details-sidebar {
+  background: #f1f5ee;
+  padding: 30px;
+  border-radius: 10px;
+  height: fit-content;
+}
+
+.details-sidebar h3 {
+  color: var(--dark-green);
+  font-size: 21px;
+  margin-bottom: 25px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #dce6d8;
+}
+
+.detail-item > svg {
+  color: #4c8145;
+  width: 22px;
+  flex-shrink: 0;
+}
+
+.detail-item div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.detail-item span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.detail-item strong {
+  font-size: 14px;
+  color: var(--dark-green);
+}
+
+.not-found {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 850px) {
+
+  .details-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .destination-details-hero {
+    height: 400px;
+  }
+
+}
+
+@media (max-width: 550px) {
+
+  .destinations-hero {
+    min-height: 320px;
+  }
+
+  .destination-details-hero {
+    height: 330px;
+  }
+
+  .destination-details-overlay {
+    padding: 6%;
+  }
+
+  .details-main h2 {
+    font-size: 29px;
+  }
+
+  .details-sidebar {
+    padding: 22px;
   }
 
 }
