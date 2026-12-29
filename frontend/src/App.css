@@ -76,6 +76,12 @@
   color: var(--green);
 }
 
+.logo img {
+  width: 145px;
+  height: 75px;
+  object-fit: contain;
+}
+
 .logo-highlight {
   color: var(--orange);
 }
@@ -706,6 +712,12 @@
   margin-bottom: 20px;
 }
 
+.footer-logo img {
+  width: 160px;
+  height: 100px;
+  object-fit: contain;
+}
+
 .footer-about p,
 .footer-contact p {
   font-size: 13px;
@@ -752,6 +764,50 @@
   color: #e1ad51;
 }
 
+/* =========================
+   ABOUT GOHIKE
+========================= */
+
+.about-details {
+  background: #f1f5ee;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.about-card {
+  background: white;
+  padding: 35px 28px;
+  border-radius: 10px;
+  border: 1px solid #e6eee3;
+  transition: 0.3s;
+}
+
+.about-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.about-card svg {
+  color: #4c8145;
+  margin-bottom: 22px;
+}
+
+.about-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: #153624;
+  font-size: 21px;
+  margin-bottom: 15px;
+}
+
+.about-card p {
+  font-size: 13px;
+  color: #718075;
+  line-height: 1.9;
+}
 
 /* =========================
    RESPONSIVE DESIGN
@@ -866,6 +922,10 @@
     grid-template-columns: 1fr;
   }
 
+  .about-grid {
+  grid-template-columns: repeat(2, 1fr);
+  }
+
   .footer-main {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -937,6 +997,10 @@
   .destination-grid,
   .features-grid {
     grid-template-columns: 1fr;
+  }
+
+  .about-grid {
+  grid-template-columns: 1fr;
   }
 
   .destination-image {
