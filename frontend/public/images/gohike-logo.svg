@@ -1,0 +1,133 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 500 500"
+  width="500"
+  height="500"
+>
+
+  <!-- Circular Background -->
+  <circle
+    cx="250"
+    cy="250"
+    r="240"
+    fill="#FFFFFF"
+    stroke="#174B2D"
+    stroke-width="10"
+  />
+
+  <!-- Rising Sun -->
+  <circle
+    cx="345"
+    cy="105"
+    r="43"
+    fill="#F59E0B"
+  />
+
+  <!-- Mountain Shadow -->
+  <path
+    d="M120 255 L260 85 L310 145 L345 110 L445 255 Z"
+    fill="#174B2D"
+  />
+
+  <!-- Main Mountain -->
+  <path
+    d="M155 250 L260 105 L310 165 L345 125 L425 250 Z"
+    fill="#174B2D"
+  />
+
+  <!-- Snow Mountain Details -->
+  <path
+    d="M260 105 L225 155 L260 140 L280 165 L300 145 Z"
+    fill="#FFFFFF"
+  />
+
+  <path
+    d="M345 125 L325 155 L350 145 L370 170 L390 165 Z"
+    fill="#FFFFFF"
+  />
+
+  <path
+    d="M310 165 L285 200 L315 185 L340 210 L360 200 Z"
+    fill="#FFFFFF"
+  />
+
+  <!-- Hiker Head -->
+  <circle
+    cx="100"
+    cy="150"
+    r="11"
+    fill="#174B2D"
+  />
+
+  <!-- Hiker Body -->
+  <path
+    d="M96 164
+       L82 190
+       L91 210
+       L112 203
+       L119 176
+       L108 164 Z"
+    fill="#174B2D"
+  />
+
+  <!-- Backpack -->
+  <path
+    d="M88 168
+       Q65 165 68 190
+       L77 204
+       L92 194 Z"
+    fill="#174B2D"
+  />
+
+  <!-- Hiker Legs -->
+  <path
+    d="M93 203 L82 233 L94 235 L108 208 Z"
+    fill="#174B2D"
+  />
+
+  <path
+    d="M108 203 L119 230 L132 232 L117 199 Z"
+    fill="#174B2D"
+  />
+
+  <!-- Hiking Stick -->
+  <path
+    d="M125 182 L139 240"
+    stroke="#174B2D"
+    stroke-width="5"
+    stroke-linecap="round"
+  />
+
+  <!-- Hiking Trail -->
+  <path
+    d="M65 275 Q200 215 435 270"
+    fill="none"
+    stroke="#65A30D"
+    stroke-width="11"
+    stroke-linecap="round"
+  />
+
+  <!-- GoHike Text -->
+  <text
+    x="250"
+    y="365"
+    text-anchor="middle"
+    font-family="Arial, sans-serif"
+    font-size="76"
+    font-weight="bold"
+    font-style="italic"
+    letter-spacing="-4"
+  >
+    <tspan fill="#174B2D">Go</tspan><tspan fill="#65A30D">Hike</tspan>
+  </text>
+
+  <!-- Bottom Green Curve -->
+  <path
+    d="M175 390 Q280 365 375 380"
+    fill="none"
+    stroke="#65A30D"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+
+</svg>
