@@ -1,4 +1,7 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
+
+import { destinations } from "../data/destinations";
 import {
   Mountain,
   MapPin,
@@ -20,31 +23,6 @@ import "../App.css";
 
 function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
-
-  const destinations = [
-    {
-      name: "Ella Rock",
-      location: "Ella, Sri Lanka",
-      description:
-        "Experience breathtaking mountain views and beautiful landscapes.",
-      image: "/images/ella-rock.jpg",
-      tag: "Popular",
-    },
-    {
-      name: "Knuckles Mountain Range",
-      location: "Central Province, Sri Lanka",
-      description: "Explore misty mountains and incredible natural beauty.",
-      image: "/images/knuckles.jpg",
-      tag: "Adventure",
-    },
-    {
-      name: "Horton Plains",
-      location: "Nuwara Eliya, Sri Lanka",
-      description: "Discover stunning grasslands and scenic hiking trails.",
-      image: "/images/horton-plains.jpg",
-      tag: "Nature",
-    },
-  ];
 
   const features = [
     {
@@ -305,7 +283,7 @@ function Home() {
             <div className="destination-card" key={place.name}>
               <div className="destination-image">
                 <img src={place.image} alt={place.name} />
-                <span className="destination-tag">{place.tag}</span>
+                <span className="destination-difficulty">{place.difficulty}</span>
               </div>
 
               <div className="destination-info">
@@ -317,18 +295,24 @@ function Home() {
                 <h3>{place.name}</h3>
                 <p>{place.description}</p>
 
-                <a href="#guides" className="card-link">
-                  Discover More <ArrowRight size={17} />
-                </a>
+                <Link
+                  to={`/destinations/${place.slug}`}
+                  className="card-link"
+               >
+                  Explore Details <ArrowRight size={17} />
+               </Link>
               </div>
             </div>
           ))}
         </div>
 
         <div className="center-button">
-          <a href="#guides" className="outline-btn">
-            Explore More Destinations <ArrowRight size={18} />
-          </a>
+          <Link
+             to="/destinations"
+            className="outline-btn"
+        >
+            Explore All Destinations <ArrowRight size={18} />
+         </Link>
         </div>
       </section>
 
