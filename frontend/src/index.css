@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
 
 * {
   margin: 0;
@@ -8,12 +8,13 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
   font-family: 'DM Sans', sans-serif;
-  background-color: #F8FAF7;
-  color: #26332C;
+  background-color: #fafbf8;
+  color: #24382d;
 }
 
 a {
@@ -29,4 +30,9 @@ button {
 img {
   max-width: 100%;
   display: block;
+}
+
+::selection {
+  background-color: #b8d5a8;
+  color: #173b2a;
 }
