@@ -116,15 +116,35 @@ function Home() {
               Sign Up
             </a>
           </div>
+          
+          <div className="mobile-auth">
+            <Link
+              to="/login"
+              className="login-link"
+              onClick={() => setMenuOpen(false)}
+            >
+                Login
+           </Link>
+
+           <Link
+               to="/signup"
+               className="signup-link"
+               onClick={() => setMenuOpen(false)}
+          >
+             Sign Up
+          </Link>
+        </div>
+        
         </div>
 
         <div className="nav-actions">
-          <a href="#join" className="login-btn">
-            Login
-          </a>
-          <a href="#join" className="signup-btn">
+         <Link to="/login" className="login-btn">
+             Login
+         </Link>
+
+         <Link to="/signup" className="signup-btn">
             Sign Up
-          </a>
+         </Link>
         </div>
 
         <button
